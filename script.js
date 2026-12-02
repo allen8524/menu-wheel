@@ -159,8 +159,7 @@ function saveState() {
 }
 
 function resizeCanvas() {
-  const rect = canvas.getBoundingClientRect();
-  const cssSize = Math.max(280, Math.round(rect.width || 640));
+  const cssSize = canvas.clientWidth || 640;
   const dpr = Math.min(window.devicePixelRatio || 1, 3);
   const pixelSize = Math.round(cssSize * dpr);
 
