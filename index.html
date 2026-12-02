@@ -24,9 +24,11 @@
     <section class="wheel-panel" aria-label="메뉴 돌림판">
       <div class="wheel-stage">
         <div class="pointer" aria-hidden="true"></div>
-        <canvas id="wheel" width="640" height="640" aria-label="등록된 메뉴로 구성된 추천 돌림판">
-          브라우저가 캔버스를 지원하지 않습니다.
-        </canvas>
+        <div class="wheel-viewport">
+          <canvas id="wheel" width="640" height="640" aria-label="등록된 메뉴로 구성된 추천 돌림판">
+            브라우저가 캔버스를 지원하지 않습니다.
+          </canvas>
+        </div>
         <button id="spinButton" class="spin-button" type="button">돌리기</button>
       </div>
 
